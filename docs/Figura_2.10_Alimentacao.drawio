@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net" modified="2026-11-24T13:37:00.000Z" agent="5.0" etag="fig2.10_clean" version="24.6.3" type="device">
+  <diagram name="Figura 2.10" id="fig2.10_clean">
+    <mxGraphModel dx="540" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="540" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="psu" value="<b>Fonte 12V</b><br>Alimenta VIN dos Arduinos e displays" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=11;fontFamily=Arial;fillColor=#0D47A1;strokeColor=#051F3D;strokeWidth=2;fontColor=#FFFFFF;spacingTop=8;spacingBottom=8;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="20" width="280" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arduinos" value="<b>Arduinos (Mega + 4 Unos)</b><br>12V no VIN → 5V interno<br>Uno Visitante manda 3,3V ao ESP32" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=11;fontFamily=Arial;fillColor=#1B5E20;strokeColor=#0D2B10;strokeWidth=2;fontColor=#FFFFFF;spacingTop=8;spacingBottom=8;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="128" width="280" height="72" as="geometry" />
+        </mxCell>
+
+        <mxCell id="displays" value="<b>Displays 24 cm</b><br>12V no ânodo • Chaves NPN no GND" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=11;fontFamily=Arial;fillColor=#FFB300;strokeColor=#E65100;strokeWidth=1.5;fontColor=#000000;spacingTop=8;spacingBottom=8;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="244" width="280" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="esp32" value="<b>ESP32</b><br>Recebe 3,3V do Uno Visitante" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=11;fontFamily=Arial;fillColor=#6A1B9A;strokeColor=#2D0A4A;strokeWidth=2;fontColor=#FFFFFF;spacingTop=8;spacingBottom=8;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="352" width="280" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gnd" value="<b>GND Comum</b><br>Fonte (-), Mega, Unos, ESP32 e NPN" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=11;fontFamily=Arial;fillColor=#F44336;strokeColor=#B71C1C;strokeWidth=2;fontColor=#FFFFFF;spacingTop=8;spacingBottom=8;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="460" width="280" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;html=1;strokeColor=#0D47A1;strokeWidth=2;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="psu" target="arduinos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="75" y="52" />
+              <mxPoint x="75" y="164" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1l" value="12V" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Arial;fontStyle=1;fontColor=#0D47A1;fillColor=#FFFFFF;rounded=1;strokeColor=#0D47A1;" vertex="1" connectable="0" parent="e1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;html=1;strokeColor=#0D47A1;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="psu" target="displays">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="465" y="52" />
+              <mxPoint x="465" y="276" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2l" value="12V" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Arial;fontStyle=1;fontColor=#0D47A1;fillColor=#FFFFFF;rounded=1;strokeColor=#0D47A1;" vertex="1" connectable="0" parent="e2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;html=1;strokeColor=#6A1B9A;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="arduinos" target="esp32">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="465" y="164" />
+              <mxPoint x="465" y="384" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3l" value="3,3V" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Arial;fontStyle=1;fontColor=#6A1B9A;fillColor=#FFFFFF;rounded=1;strokeColor=#6A1B9A;" vertex="1" connectable="0" parent="e3">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#F44336;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="esp32" target="gnd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4l" value="GND" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=10;fontFamily=Arial;fontStyle=1;fontColor=#F44336;fillColor=#FFFFFF;rounded=1;strokeColor=#F44336;" vertex="1" connectable="0" parent="e4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="leg" value="■ Azul: Fonte 12V &nbsp;•&nbsp; ■ Verde: Arduinos &nbsp;•&nbsp; ■ Amarelo: Displays<br>■ Roxo: ESP32 (3,3V) &nbsp;•&nbsp; ■ Vermelho: GND comum" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=10;fontFamily=Arial;fontColor=#000000;fillColor=#F8F9FA;strokeColor=#BDBDBD;strokeWidth=1;spacingTop=6;spacingBottom=6;spacingLeft=10;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="130" y="564" width="280" height="54" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
